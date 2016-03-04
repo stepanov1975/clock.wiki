@@ -1,2 +1,2 @@
 Welcome to the clock wiki!
-![Clock](https://goo.gl/photos/2wrTcEdyJwY78agU8)
+![](https://goo.gl/photos/eMGJjcnfvBwdf4vE6)
